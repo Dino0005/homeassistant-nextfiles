@@ -5,6 +5,12 @@ Tutte le modifiche importanti a questo progetto saranno documentate in questo fi
 Il formato è basato su [Keep a Changelog](https://keepachangelog.com/it/1.0.0/),
 e questo progetto aderisce al [Semantic Versioning](https://semver.org/lang/it/).
 
+## [1.4.9] - 2026-12-11
+
+### Updated
+- **Nextcloud** 35.0.3 → 35.0.4
+- **Updated base image** to v3.24-2026.11.1
+
 ## [1.4.8] - 2026-11-13
 
 ### Updated
