@@ -1,5 +1,10 @@
 # Registro delle modifiche - Redis Lite
 
+## [1.0.8] 2026-12-11
+
+#### Updated
+- Updated base image to v3.24-2026.11.1
+
 ## [1.0.7] 2026-11-13
 
 #### Updated
