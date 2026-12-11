@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5
+- Immagine base aggiornata a v3.24-2026.11.1
+- Aggiornamento di OwnTone alla versione **29.4**
+
 ## 1.1.4
 Immagine base aggiornata a v3.24-2026.11.0
 
