@@ -1,5 +1,5 @@
 # Base image: Now manifest multi-platform (aarch64+amd64)
-FROM ghcr.io/home-assistant/base:3.24-2026.11.0
+FROM ghcr.io/home-assistant/base:3.24-2026.11.1
 
 LABEL \
     org.opencontainers.image.title="Nextfiles" \
@@ -11,7 +11,7 @@ LABEL \
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Setup base
-ARG NEXTCLOUD_VERSION="35.0.3"
+ARG NEXTCLOUD_VERSION="35.0.4"
 ENV NEXTCLOUD_VERSION=${NEXTCLOUD_VERSION}
 ARG PHP_VERSION="85"
 ENV PHP_VERSION=${PHP_VERSION}
