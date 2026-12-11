@@ -2,6 +2,12 @@
 
 Tutte le modifiche rilevanti a questa App sono documentate in questo file.
 
+## 1.2.1 - 2026-12-11
+
+### Modificato
+- Immagine base aggiornata alla v3.24-2026.11.1
+- Aggiornata la versione pinnata di `whisper.cpp` da `v1.9.5` a `v1.9.6`.
+
 ## 1.2.0 - 2026-11-13
 
 ### Modificato
