@@ -1,4 +1,4 @@
-FROM ghcr.io/home-assistant/base:3.24-2026.11.0
+FROM ghcr.io/home-assistant/base:3.24-2026.11.1
 
 # Set shell
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
