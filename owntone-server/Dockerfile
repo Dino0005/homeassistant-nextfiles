@@ -1,5 +1,5 @@
-ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24-2026.11.0
-ARG OWNTONE_VERSION=29.3
+ARG BUILD_FROM=ghcr.io/home-assistant/base:3.24-2026.11.1
+ARG OWNTONE_VERSION=29.4
 
 # ─── Stage 1: Compilazione ───────────────────────────────────────────────────
 FROM ${BUILD_FROM} AS build
